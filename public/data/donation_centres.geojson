@@ -1,0 +1,1581 @@
+{
+	"type" : "FeatureCollection",
+	"name" : "REUSECHANNELS",
+	"features" : [
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.8339928720347, 1.2875206745892682 ]
+			},
+			"properties" : {
+				"OBJECTID" : 321,
+				"NAME" : "Blessings in a Bag",
+				"ACCEPTEDITEMS" : "Clothing",
+				"DESCRIPTION" : "Blessings in a Bag supports low-opportunity, under-resourced youth. They accept items which are in \"like new\" condition. A rule of thumb when giving items is that if they are items you would lovingly present to a friend or to your own children, then they can accept it.",
+				"REUSETYPE" : "Donate",
+				"FULLADDRESS" : "315 Outram Road, Tan Boon Liat Building #08-06A",
+				"BLOCK" : "315",
+				"STREETNAME" : "Outram Road",
+				"BUILDINGNAME" : "Tan Boon Liat Building #08-06A",
+				"POSTCODE" : "169074",
+				"INC_CRC" : "BC1B213D8453E020",
+				"FMEL_UPD_D" : "20221129153027"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.88409768240771, 1.337711352241558 ]
+			},
+			"properties" : {
+				"OBJECTID" : 322,
+				"NAME" : "Cash Converters - E-Commerce Collection Centre",
+				"ACCEPTEDITEMS" : "Baby and children's Items , Bags and accessories , Books, Clothing , Furniture , Household goods , ICT equipment , Other electrical appliances , Shoes , Stationery , Toys",
+				"DESCRIPTION" : "Cash Converters is a place to buy and sell. Individuals can go to a counter to sell their goods, or browse and shop through their large selection of used and new goods.",
+				"REUSETYPE" : "Resell",
+				"FULLADDRESS" : "136 Joo Seng Road, #01-01",
+				"BLOCK" : "136",
+				"STREETNAME" : "Joo Seng Road",
+				"BUILDINGNAME" : "#01-01",
+				"POSTCODE" : "368360",
+				"INC_CRC" : "17AA8A105C51E4D3",
+				"FMEL_UPD_D" : "20221129153027"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.8425183618934, 1.3609659468957596 ]
+			},
+			"properties" : {
+				"OBJECTID" : 323,
+				"NAME" : "Salvation Army - Bishan",
+				"ACCEPTEDITEMS" : "Baby and children's Items , Books, Clothing , Furniture , Household goods , ICT equipment , Large home appliances , Other electrical appliances , Shoes , Stationery , Toys",
+				"DESCRIPTION" : "The Salvation Army's social enterprise arm (Red Shield Industries) processes the donated items and retails those that are in good condition at their Family Stores located across Singapore.",
+				"REUSETYPE" : "Donate",
+				"FULLADDRESS" : "20 Bishan Street 22",
+				"BLOCK" : "20",
+				"STREETNAME" : "Bishan Street 22",
+				"BUILDINGNAME" : null,
+				"POSTCODE" : "579768",
+				"INC_CRC" : "25A8003CE61C5BAB",
+				"FMEL_UPD_D" : "20221129153027"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.75775424191463, 1.4111897096368882 ]
+			},
+			"properties" : {
+				"OBJECTID" : 324,
+				"NAME" : "Salvation Army - Headquarters",
+				"ACCEPTEDITEMS" : "Baby and children's Items , Books, Clothing , Furniture , Household goods , ICT equipment , Large home appliances , Other electrical appliances , Shoes , Stationery , Toys",
+				"DESCRIPTION" : "The Salvation Army's social enterprise arm (Red Shield Industries) processes the donated items and retails those that are in good condition at their Family Stores located across Singapore.",
+				"REUSETYPE" : "Donate",
+				"FULLADDRESS" : "1 Mandai Link Road",
+				"BLOCK" : "1",
+				"STREETNAME" : "Mandai Link Road",
+				"BUILDINGNAME" : null,
+				"POSTCODE" : "728650",
+				"INC_CRC" : "6B613F702B8ACA24",
+				"FMEL_UPD_D" : "20221129153027"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.83768435842345, 1.3013850949010322 ]
+			},
+			"properties" : {
+				"OBJECTID" : 325,
+				"NAME" : "Zara - 313 Somerset",
+				"ACCEPTEDITEMS" : "Bags and accessories , Clothing , Shoes",
+				"DESCRIPTION" : "Zara runs a used clothing collection programme. The donated garments are channeled to the organisations they work with. These may be donated to those in need, marketed through charitable channels used by the non-profit organisations to finance their social projects, reused and transformed into other textile products such as cloths, or recycled into new fibres and materials for the construction and automotive sectors.",
+				"REUSETYPE" : "Donate",
+				"FULLADDRESS" : "313 Orchard Road, 313 Somerset, #B1-01 to 05, #01-01 to 05, #02-01 to 06",
+				"BLOCK" : "313",
+				"STREETNAME" : "Orchard Road",
+				"BUILDINGNAME" : "313 Somerset, #B1-01 to 05, #01-01 to 05, #02-01 to 06",
+				"POSTCODE" : "238895",
+				"INC_CRC" : "A9D27B103684B21B",
+				"FMEL_UPD_D" : "20221129153027"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.83175791999047, 1.2938023464451105 ]
+			},
+			"properties" : {
+				"OBJECTID" : 326,
+				"NAME" : "Zara - Great World City",
+				"ACCEPTEDITEMS" : "Bags and accessories , Clothing , Shoes",
+				"DESCRIPTION" : "Zara runs a used clothing collection programme. The donated garments are channeled to the organisations they work with. These may be donated to those in need, marketed through charitable channels used by the non-profit organisations to finance their social projects, reused and transformed into other textile products such as cloths, or recycled into new fibres and materials for the construction and automotive sectors.",
+				"REUSETYPE" : "Donate",
+				"FULLADDRESS" : "1 Kim Seng Promenade, Great World City #01-158",
+				"BLOCK" : "1",
+				"STREETNAME" : "Kim Seng Promenade",
+				"BUILDINGNAME" : "Great World City, #01-158",
+				"POSTCODE" : "237994",
+				"INC_CRC" : "C8D45DC641988B21",
+				"FMEL_UPD_D" : "20221129153027"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.8313951318169, 1.3040357703059604 ]
+			},
+			"properties" : {
+				"OBJECTID" : 327,
+				"NAME" : "Zara - ION Orchard",
+				"ACCEPTEDITEMS" : "Bags and accessories , Clothing , Shoes",
+				"DESCRIPTION" : "Zara runs a used clothing collection programme. The donated garments are channeled to the organisations they work with. These may be donated to those in need, marketed through charitable channels used by the non-profit organisations to finance their social projects, reused and transformed into other textile products such as cloths, or recycled into new fibres and materials for the construction and automotive sectors.",
+				"REUSETYPE" : "Donate",
+				"FULLADDRESS" : "2 Orchard Turn, ION Orchard #B2-03 & #B3-05",
+				"BLOCK" : "2",
+				"STREETNAME" : "Orchard Turn",
+				"BUILDINGNAME" : "ION Orchard, #B2-03 & #B3-05",
+				"POSTCODE" : "238801",
+				"INC_CRC" : "0D92D93EF824EEF9",
+				"FMEL_UPD_D" : "20221129153027"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.8307225857939, 1.3050872212538245 ]
+			},
+			"properties" : {
+				"OBJECTID" : 328,
+				"NAME" : "Zara - Liat Towers",
+				"ACCEPTEDITEMS" : "Bags and accessories , Clothing , Shoes",
+				"DESCRIPTION" : "Zara runs a used clothing collection programme. The donated garments are channeled to the organisations they work with. These may be donated to those in need, marketed through charitable channels used by the non-profit organisations to finance their social projects, reused and transformed into other textile products such as cloths, or recycled into new fibres and materials for the construction and automotive sectors.",
+				"REUSETYPE" : "Donate",
+				"FULLADDRESS" : "541 Orchard Road, Liat Towers #02-02, #03-02",
+				"BLOCK" : "541",
+				"STREETNAME" : "Orchard Road",
+				"BUILDINGNAME" : "Liat Towers #02-02, #03-02",
+				"POSTCODE" : "238881",
+				"INC_CRC" : "721202D93CC7066A",
+				"FMEL_UPD_D" : "20221129153027"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.85830838860707, 1.282333350982249 ]
+			},
+			"properties" : {
+				"OBJECTID" : 329,
+				"NAME" : "Zara - Marina Bay Sands",
+				"ACCEPTEDITEMS" : "Bags and accessories , Clothing , Shoes",
+				"DESCRIPTION" : "Zara runs a used clothing collection programme. The donated garments are channeled to the organisations they work with. These may be donated to those in need, marketed through charitable channels used by the non-profit organisations to finance their social projects, reused and transformed into other textile products such as cloths, or recycled into new fibres and materials for the construction and automotive sectors.",
+				"REUSETYPE" : "Donate",
+				"FULLADDRESS" : "10 Bayfront Avenue, Marina Bay Sands #B2-08/14/113",
+				"BLOCK" : "10",
+				"STREETNAME" : "Bayfront Avenue",
+				"BUILDINGNAME" : "Marina Bay Sands #B2-08/14/113",
+				"POSTCODE" : "18956",
+				"INC_CRC" : "EE049C9592521F1E",
+				"FMEL_UPD_D" : "20221129153027"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.85700734100752, 1.2914552590652084 ]
+			},
+			"properties" : {
+				"OBJECTID" : 330,
+				"NAME" : "Zara - Marina Square",
+				"ACCEPTEDITEMS" : "Bags and accessories , Clothing , Shoes",
+				"DESCRIPTION" : "Zara runs a used clothing collection programme. The donated garments are channeled to the organisations they work with. These may be donated to those in need, marketed through charitable channels used by the non-profit organisations to finance their social projects, reused and transformed into other textile products such as cloths, or recycled into new fibres and materials for the construction and automotive sectors.",
+				"REUSETYPE" : "Donate",
+				"FULLADDRESS" : "6 Raffles Boulevard, Marina Square #02-118 to 120/122 to 126",
+				"BLOCK" : "6",
+				"STREETNAME" : "Raffles Boulevard",
+				"BUILDINGNAME" : "Marina Square #02-118 to 120/122 to 126",
+				"POSTCODE" : "39594",
+				"INC_CRC" : "ADBAF9D2F43B4C96",
+				"FMEL_UPD_D" : "20221129153027"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.82158925490758, 1.263895802318296 ]
+			},
+			"properties" : {
+				"OBJECTID" : 331,
+				"NAME" : "Zara - Vivo City",
+				"ACCEPTEDITEMS" : "Bags and accessories , Clothing , Shoes",
+				"DESCRIPTION" : "Zara runs a used clothing collection programme. The donated garments are channeled to the organisations they work with. These may be donated to those in need, marketed through charitable channels used by the non-profit organisations to finance their social projects, reused and transformed into other textile products such as cloths, or recycled into new fibres and materials for the construction and automotive sectors.",
+				"REUSETYPE" : "Donate",
+				"FULLADDRESS" : "1 HarbourFront Avenue, Vivo City #01-28",
+				"BLOCK" : "1",
+				"STREETNAME" : "Harbourfront Avenue",
+				"BUILDINGNAME" : "Vivo City #01-28",
+				"POSTCODE" : "98585",
+				"INC_CRC" : "57517317737C69F9",
+				"FMEL_UPD_D" : "20221129153027"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.85284480695933, 1.277372343251289 ]
+			},
+			"properties" : {
+				"OBJECTID" : 332,
+				"NAME" : "The Fashion Pulpit",
+				"ACCEPTEDITEMS" : "Clothing",
+				"DESCRIPTION" : "The Fashion Pulpit is a permanent swapping fashion space. You can swap from pre-loved fashion pieces and upcycle.",
+				"REUSETYPE" : "Repair, Resell",
+				"FULLADDRESS" : "5 Straits View, Marina One The Heart #01-04",
+				"BLOCK" : "5",
+				"STREETNAME" : "Straits View",
+				"BUILDINGNAME" : "Marina One The Heart #01-04",
+				"POSTCODE" : "18935",
+				"INC_CRC" : "A2946B973B3D6330",
+				"FMEL_UPD_D" : "20220822165846"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.8479442833478, 1.370603119735761 ]
+			},
+			"properties" : {
+				"OBJECTID" : 333,
+				"NAME" : "Cash Converters - Ang Mo Kio",
+				"ACCEPTEDITEMS" : "Baby and children's Items , Bags and accessories , Books, Clothing , Furniture , Household goods , ICT equipment , Other electrical appliances , Shoes , Stationery , Toys",
+				"DESCRIPTION" : "Cash Converters is a place to buy and sell. Individuals can go to a counter to sell their goods, or browse and shop through their large selection of used and new goods.",
+				"REUSETYPE" : "Resell",
+				"FULLADDRESS" : "710A Ang Mo Kio Avenue 8, #01-2625",
+				"BLOCK" : "710A",
+				"STREETNAME" : "Ang Mo Kio Avenue 8",
+				"BUILDINGNAME" : "#01-1625",
+				"POSTCODE" : "561710",
+				"INC_CRC" : "038FE5DE5F4A5930",
+				"FMEL_UPD_D" : "20220822165846"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.8446970853951, 1.2849988277129758 ]
+			},
+			"properties" : {
+				"OBJECTID" : 334,
+				"NAME" : "Cash Converters - Chinatown",
+				"ACCEPTEDITEMS" : "Baby and children's Items , Bags and accessories , Books, Clothing , Furniture , Household goods , ICT equipment , Other electrical appliances , Shoes , Stationery , Toys",
+				"DESCRIPTION" : "Cash Converters is a place to buy and sell. Individuals can go to a counter to sell their goods, or browse and shop through their large selection of used and new goods.",
+				"REUSETYPE" : "Resell",
+				"FULLADDRESS" : "133 New Bridge Road, Chinatown Point #B1-07",
+				"BLOCK" : "133",
+				"STREETNAME" : "New Bridge Road",
+				"BUILDINGNAME" : "Chinatown Point #B1-07",
+				"POSTCODE" : "59413",
+				"INC_CRC" : "CA38BDBE7E30B797",
+				"FMEL_UPD_D" : "20220822165846"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.73937138996443, 1.3337534319903608 ]
+			},
+			"properties" : {
+				"OBJECTID" : 335,
+				"NAME" : "Cash Converters - Jurong East",
+				"ACCEPTEDITEMS" : "Baby and children's Items , Bags and accessories , Books, Clothing , Furniture , Household goods , ICT equipment , Other electrical appliances , Shoes , Stationery , Toys",
+				"DESCRIPTION" : "Cash Converters is a place to buy and sell. Individuals can go to a counter to sell their goods, or browse and shop through their large selection of used and new goods.",
+				"REUSETYPE" : "Resell",
+				"FULLADDRESS" : "135 Jurong Gateway Road, #01-315",
+				"BLOCK" : "135",
+				"STREETNAME" : "Jurong Gateway Road",
+				"BUILDINGNAME" : "#01-315",
+				"POSTCODE" : "600135",
+				"INC_CRC" : "7154D9F74F2AEB5D",
+				"FMEL_UPD_D" : "20220822165846"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.78408401569463, 1.2927743133923038 ]
+			},
+			"properties" : {
+				"OBJECTID" : 336,
+				"NAME" : "Dignity Mama - National University Hospital",
+				"ACCEPTEDITEMS" : "Books, Stationery",
+				"DESCRIPTION" : "Dignity Mama is a social enterprise under Project Dignity that employs adults with special needs. Patrons can drop off pre-loved books at their kiosks, which are then resold at low prices. This micro-enterprise model allows adults with special needs to gain basic entrepreneurial skills.",
+				"REUSETYPE" : "Donate",
+				"FULLADDRESS" : "1 Lower Kent Ridge Road, One@KentRidge #01-39",
+				"BLOCK" : "1",
+				"STREETNAME" : "Lower Kent Ridge Road",
+				"BUILDINGNAME" : "One@KentRidge #01-39",
+				"POSTCODE" : "119082",
+				"INC_CRC" : "C1403E37E97DBBB4",
+				"FMEL_UPD_D" : "20220822165846"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.74386545497144, 1.335533819151451 ]
+			},
+			"properties" : {
+				"OBJECTID" : 337,
+				"NAME" : "Dignity Mama - Ng Teng Fong",
+				"ACCEPTEDITEMS" : "Books, Stationery",
+				"DESCRIPTION" : "Dignity Mama is a social enterprise under Project Dignity that employs adults with special needs. Patrons can drop off pre-loved books at their kiosks, which are then resold at low prices. This micro-enterprise model allows adults with special needs to gain basic entrepreneurial skills.",
+				"REUSETYPE" : "Donate",
+				"FULLADDRESS" : "1 Jurong East Street 21, Tower A NTFGH Clinics #02-10",
+				"BLOCK" : "1",
+				"STREETNAME" : "Jurong East Street 21",
+				"BUILDINGNAME" : "Tower A NTFGH Clinics #02-10",
+				"POSTCODE" : "609606",
+				"INC_CRC" : "AF1B1F4063DF1F9F",
+				"FMEL_UPD_D" : "20220822165846"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.89300133613051, 1.3942994115894503 ]
+			},
+			"properties" : {
+				"OBJECTID" : 338,
+				"NAME" : "Dignity Mama - Sengkang Hospital",
+				"ACCEPTEDITEMS" : "Books, Stationery",
+				"DESCRIPTION" : "Dignity Mama is a social enterprise under Project Dignity that employs adults with special needs. Patrons can drop off pre-loved books at their kiosks, which are then resold at low prices. This micro-enterprise model allows adults with special needs to gain basic entrepreneurial skills.",
+				"REUSETYPE" : "Donate",
+				"FULLADDRESS" : "110 Sengkang East Way, Level 1 SKH Campus",
+				"BLOCK" : "110",
+				"STREETNAME" : "Sengkang East Way",
+				"BUILDINGNAME" : "Level 1 SKH Campus",
+				"POSTCODE" : "544886",
+				"INC_CRC" : "E1479B049348A9A8",
+				"FMEL_UPD_D" : "20220822165846"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.89362688212718, 1.3264326626662628 ]
+			},
+			"properties" : {
+				"OBJECTID" : 339,
+				"NAME" : "Dress for Success",
+				"ACCEPTEDITEMS" : "Bags and accessories , Clothing",
+				"DESCRIPTION" : "The mission of Dress for Success is to empower women to achieve economic independence by providing support, professional attire and the development tools to help women thrive in work and life. Donate clothes which their clients can wear for job interviews. [Currently closed for clothing donations till further notice]",
+				"REUSETYPE" : "Donate",
+				"FULLADDRESS" : "6 Ubi Road 1, Wintech Centre #04-11",
+				"BLOCK" : "6",
+				"STREETNAME" : "Ubi Road 1",
+				"BUILDINGNAME" : "Wintech Centre #04-11",
+				"POSTCODE" : "408726",
+				"INC_CRC" : "353FE5A7C0FD587B",
+				"FMEL_UPD_D" : "20220822165846"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.84868762329762, 1.2774392684096108 ]
+			},
+			"properties" : {
+				"OBJECTID" : 340,
+				"NAME" : "Essential Extra",
+				"ACCEPTEDITEMS" : "Books, Stationery",
+				"DESCRIPTION" : "Essential Extra is a gift store which also runs a donation drive for stationery and English storybooks. The donations will go to the children of Anecito Panolino Elementary School in Passi, Iloilo, Philippines. The school was hit by Typhoon Yolanda in 2013 and other subsequent natural disasters, and has never fully recovered.",
+				"REUSETYPE" : "Donate",
+				"FULLADDRESS" : "6A Shenton Way, #01-39/40",
+				"BLOCK" : "6A",
+				"STREETNAME" : "Shenton Way",
+				"BUILDINGNAME" : "#01-39/40",
+				"POSTCODE" : "68815",
+				"INC_CRC" : "F8DDC5C4C1BD17E6",
+				"FMEL_UPD_D" : "20220822165846"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.79942322022333, 1.2773985575889695 ]
+			},
+			"properties" : {
+				"OBJECTID" : 341,
+				"NAME" : "Greensquare - Alexandra Technopark A",
+				"ACCEPTEDITEMS" : "Bags and accessories , Clothing , Household goods , Shoes",
+				"DESCRIPTION" : "Greensquare provides textile recycling services to households and organizations in Singapore. They operate a free doorstep textiles recyclables collection. Collected recyclables are sold to second-hand textile importers in various developing countries, supporting business model of providing free collection services and educational activities.",
+				"REUSETYPE" : "Donate",
+				"FULLADDRESS" : "438A Alexandra Road, Lobby 2 Level 1",
+				"BLOCK" : "438A",
+				"STREETNAME" : "Alexandra Road",
+				"BUILDINGNAME" : "Lobby 2 Level 1",
+				"POSTCODE" : "119968",
+				"INC_CRC" : "7C1CAFB890EE4420",
+				"FMEL_UPD_D" : "20220822165846"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.79942322022333, 1.2773985575889695 ]
+			},
+			"properties" : {
+				"OBJECTID" : 342,
+				"NAME" : "Greensquare - Alexandra Technopark B",
+				"ACCEPTEDITEMS" : "Bags and accessories , Clothing , Household goods , Shoes",
+				"DESCRIPTION" : "Greensquare provides textile recycling services to households and organizations in Singapore. They operate a free doorstep textiles recyclables collection. Collected recyclables are sold to second-hand textile importers in various developing countries, supporting business model of providing free collection services and educational activities.",
+				"REUSETYPE" : "Donate",
+				"FULLADDRESS" : "438B Alexandra Road, Lobby 2 Level 1",
+				"BLOCK" : "438B",
+				"STREETNAME" : "Alexandra Road",
+				"BUILDINGNAME" : "Lobby 2 Level 1",
+				"POSTCODE" : "119968",
+				"INC_CRC" : "7C1CAFB8D1BF4B18",
+				"FMEL_UPD_D" : "20220822165846"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.78740406092639, 1.299294055730761 ]
+			},
+			"properties" : {
+				"OBJECTID" : 343,
+				"NAME" : "Greensquare - Fusionopolis One",
+				"ACCEPTEDITEMS" : "Bags and accessories , Clothing , Household goods , Shoes",
+				"DESCRIPTION" : "Greensquare provides textile recycling services to households and organizations in Singapore. They operate a free doorstep textiles recyclables collection. Collected recyclables are sold to second-hand textile importers in various developing countries, supporting business model of providing free collection services and educational activities.",
+				"REUSETYPE" : "Donate",
+				"FULLADDRESS" : "1 Fusionopolis Way Connexis, B2 North (near toilets)/ escalator (next to MRT)",
+				"BLOCK" : "1",
+				"STREETNAME" : "Fusionopolis Way Connexis",
+				"BUILDINGNAME" : "B2 North (near toilets)/ escalator (next to MRT)",
+				"POSTCODE" : "138632",
+				"INC_CRC" : "FD95546E54CE5E9F",
+				"FMEL_UPD_D" : "20220822165846"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.7885561682442, 1.2984333367466787 ]
+			},
+			"properties" : {
+				"OBJECTID" : 344,
+				"NAME" : "Greensquare - Fusionopolis Two",
+				"ACCEPTEDITEMS" : "Bags and accessories , Clothing , Household goods , Shoes",
+				"DESCRIPTION" : "Greensquare provides textile recycling services to households and organizations in Singapore. They operate a free doorstep textiles recyclables collection. Collected recyclables are sold to second-hand textile importers in various developing countries, supporting business model of providing free collection services and educational activities.",
+				"REUSETYPE" : "Donate",
+				"FULLADDRESS" : "2 Fusionopolis Way, Tower B (Kinesis) Level 1 Carpark Lift Lobby",
+				"BLOCK" : "2",
+				"STREETNAME" : "Fusionopolis Way",
+				"BUILDINGNAME" : "Tower B (Kinesis) Level 1 Carpark Lift Lobby",
+				"POSTCODE" : "138634",
+				"INC_CRC" : "723FDEC9641ACEF8",
+				"FMEL_UPD_D" : "20220822165846"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.77394894108987, 1.3053214709934502 ]
+			},
+			"properties" : {
+				"OBJECTID" : 345,
+				"NAME" : "Greensquare - NUS Utown Residence (Green Wardrobe)",
+				"ACCEPTEDITEMS" : "Bags and accessories , Clothing , Household goods , Shoes",
+				"DESCRIPTION" : "Greensquare provides textile recycling services to households and organizations in Singapore. They operate a free doorstep textiles recyclables collection. Collected recyclables are sold to second-hand textile importers in various developing countries, supporting business model of providing free collection services and educational activities.",
+				"REUSETYPE" : "Donate",
+				"FULLADDRESS" : "36 College Avenue E, North Tower",
+				"BLOCK" : "36",
+				"STREETNAME" : "College Avenue E",
+				"BUILDINGNAME" : "North Tower",
+				"POSTCODE" : "138600",
+				"INC_CRC" : "42E53D3F3947191F",
+				"FMEL_UPD_D" : "20220822165846"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.84998479493493, 1.2912440003346848 ]
+			},
+			"properties" : {
+				"OBJECTID" : 346,
+				"NAME" : "Greensquare - The Green Collective at Funan",
+				"ACCEPTEDITEMS" : "Bags and accessories , Clothing , Household goods , Shoes",
+				"DESCRIPTION" : "Greensquare provides textile recycling services to households and organizations in Singapore. They operate a free doorstep textiles recyclables collection. Collected recyclables are sold to second-hand textile importers in various developing countries, supporting business model of providing free collection services and educational activities.",
+				"REUSETYPE" : "Donate",
+				"FULLADDRESS" : "107 North Bridge Road, Funan #02-18",
+				"BLOCK" : "107",
+				"STREETNAME" : "North Bridge Road",
+				"BUILDINGNAME" : "#02-18",
+				"POSTCODE" : "179105",
+				"INC_CRC" : "BD47134DAB5D7921",
+				"FMEL_UPD_D" : "20220822165846"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.92210296099049, 1.3236517201379736 ]
+			},
+			"properties" : {
+				"OBJECTID" : 347,
+				"NAME" : "Greensquare - Viva Business Mall",
+				"ACCEPTEDITEMS" : "Bags and accessories , Clothing , Household goods , Shoes",
+				"DESCRIPTION" : "Greensquare provides textile recycling services to households and organizations in Singapore. They operate a free doorstep textiles recyclables collection. Collected recyclables are sold to second-hand textile importers in various developing countries, supporting business model of providing free collection services and educational activities.",
+				"REUSETYPE" : "Donate",
+				"FULLADDRESS" : "750 Chai Chee Road, Lift Lobby 1",
+				"BLOCK" : "750",
+				"STREETNAME" : "Chai Chee Road",
+				"BUILDINGNAME" : "Lift Lobby 1",
+				"POSTCODE" : "469000",
+				"INC_CRC" : "B5822A1BBD0F6C53",
+				"FMEL_UPD_D" : "20220822165846"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.8313951318169, 1.3040357703059604 ]
+			},
+			"properties" : {
+				"OBJECTID" : 348,
+				"NAME" : "H&M - Ion Orchard",
+				"ACCEPTEDITEMS" : "Clothing",
+				"DESCRIPTION" : "H&M runs a Garment Collecting Programme which accepts any unwanted clothes or textiles, by any brand and in any condition. Clothes that can be reworn will be marketed as second-hand goods, while those that can't will be shredded and recycled to produce new clothes, insulation material, or cleaning cloths.",
+				"REUSETYPE" : "Donate",
+				"FULLADDRESS" : "2 Orchard Turn, ION Orchard #B2-28/31 & B3-27/34",
+				"BLOCK" : "2",
+				"STREETNAME" : "Orchard Turn",
+				"BUILDINGNAME" : "ION Orchard, #B2-28/31 & B3-27/34,",
+				"POSTCODE" : "238801",
+				"INC_CRC" : "0D92D93E0EAD23DC",
+				"FMEL_UPD_D" : "20220822165846"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.74317043629249, 1.333200210383313 ]
+			},
+			"properties" : {
+				"OBJECTID" : 349,
+				"NAME" : "H&M - JEM",
+				"ACCEPTEDITEMS" : "Clothing",
+				"DESCRIPTION" : "H&M runs a Garment Collecting Programme which accepts any unwanted clothes or textiles, by any brand and in any condition. Clothes that can be reworn will be marketed as second-hand goods, while those that can't will be shredded and recycled to produce new clothes, insulation material, or cleaning cloths.",
+				"REUSETYPE" : "Donate",
+				"FULLADDRESS" : "50 Jurong Gateway Road, JEM, #01-01 & #02-01/02/03 & #03-01/02",
+				"BLOCK" : "50",
+				"STREETNAME" : "Jurong Gateway Road",
+				"BUILDINGNAME" : "JEM, #01-01 & #02-01/02/03 & #03-01/02",
+				"POSTCODE" : "608549",
+				"INC_CRC" : "F0F20CDE663A6F06",
+				"FMEL_UPD_D" : "20220822165846"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.87433230033443, 1.3005877495943234 ]
+			},
+			"properties" : {
+				"OBJECTID" : 350,
+				"NAME" : "H&M - Kallang Wave Mall",
+				"ACCEPTEDITEMS" : "Clothing",
+				"DESCRIPTION" : "H&M runs a Garment Collecting Programme which accepts any unwanted clothes or textiles, by any brand and in any condition. Clothes that can be reworn will be marketed as second-hand goods, while those that can't will be shredded and recycled to produce new clothes, insulation material, or cleaning cloths.",
+				"REUSETYPE" : "Donate",
+				"FULLADDRESS" : "1 Stadium Place, Kallang Wave Mall, #01-01/74 to 78",
+				"BLOCK" : "1",
+				"STREETNAME" : "Stadium Place",
+				"BUILDINGNAME" : "Kallang Wave Mall, #01-01/74 to 78",
+				"POSTCODE" : "397691",
+				"INC_CRC" : "B384B7B059AD1D10",
+				"FMEL_UPD_D" : "20220822165846"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.87170454944983, 1.3504381717743235 ]
+			},
+			"properties" : {
+				"OBJECTID" : 351,
+				"NAME" : "H&M - NEX",
+				"ACCEPTEDITEMS" : "Clothing",
+				"DESCRIPTION" : "H&M runs a Garment Collecting Programme which accepts any unwanted clothes or textiles, by any brand and in any condition. Clothes that can be reworn will be marketed as second-hand goods, while those that can't will be shredded and recycled to produce new clothes, insulation material, or cleaning cloths.",
+				"REUSETYPE" : "Donate",
+				"FULLADDRESS" : "23 Serangoon Central, NEX, #01-12 to #01-33 23",
+				"BLOCK" : "23",
+				"STREETNAME" : "Serangoon Central",
+				"BUILDINGNAME" : "NEX, #01-12 to #01-33 23",
+				"POSTCODE" : "556083",
+				"INC_CRC" : "0D7832C1225A6C69",
+				"FMEL_UPD_D" : "20220822165846"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.83732812559549, 1.3014033148271753 ]
+			},
+			"properties" : {
+				"OBJECTID" : 352,
+				"NAME" : "H&M - Orchard Building",
+				"ACCEPTEDITEMS" : "Clothing",
+				"DESCRIPTION" : "H&M runs a Garment Collecting Programme which accepts any unwanted clothes or textiles, by any brand and in any condition. Clothes that can be reworn will be marketed as second-hand goods, while those that can't will be shredded and recycled to produce new clothes, insulation material, or cleaning cloths.",
+				"REUSETYPE" : "Donate",
+				"FULLADDRESS" : "1 Grange Road, Orchard Building #01-01 to #04-01",
+				"BLOCK" : "1",
+				"STREETNAME" : "Grange Road",
+				"BUILDINGNAME" : "Orchard Building #01-01 to #04-01",
+				"POSTCODE" : "239693",
+				"INC_CRC" : "030F7F5A90BECD31",
+				"FMEL_UPD_D" : "20220822165846"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.89380933986325, 1.3176713095669683 ]
+			},
+			"properties" : {
+				"OBJECTID" : 353,
+				"NAME" : "H&M - Paya Lebar Quarter Mall",
+				"ACCEPTEDITEMS" : "Clothing",
+				"DESCRIPTION" : "H&M runs a Garment Collecting Programme which accepts any unwanted clothes or textiles, by any brand and in any condition. Clothes that can be reworn will be marketed as second-hand goods, while those that can't will be shredded and recycled to produce new clothes, insulation material, or cleaning cloths.",
+				"REUSETYPE" : "Donate",
+				"FULLADDRESS" : "10 Paya Lebar Road, Paya Lebar Quarter, #01-01/01A/02",
+				"BLOCK" : "10",
+				"STREETNAME" : "Paya Lebar Quarter",
+				"BUILDINGNAME" : "Paya Lebar Quarter, #01-01/01A/02",
+				"POSTCODE" : "408533",
+				"INC_CRC" : "E69E0606A5EBA8E2",
+				"FMEL_UPD_D" : "20220822165846"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.85767549794905, 1.2948790411732793 ]
+			},
+			"properties" : {
+				"OBJECTID" : 354,
+				"NAME" : "H&M - Suntec City",
+				"ACCEPTEDITEMS" : "Clothing",
+				"DESCRIPTION" : "H&M runs a Garment Collecting Programme which accepts any unwanted clothes or textiles, by any brand and in any condition. Clothes that can be reworn will be marketed as second-hand goods, while those that can't will be shredded and recycled to produce new clothes, insulation material, or cleaning cloths.",
+				"REUSETYPE" : "Donate",
+				"FULLADDRESS" : "3 Temasek Boulevard, Suntec City Mall, #01-307/308/309/311 & #02-388",
+				"BLOCK" : "3",
+				"STREETNAME" : "Temasek Boulevard",
+				"BUILDINGNAME" : "Suntec City Mall, #01-307/308/309/311 & #02-388",
+				"POSTCODE" : "38983",
+				"INC_CRC" : "16B4C2F547B170B0",
+				"FMEL_UPD_D" : "20220822165846"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.84346318597655, 1.3173346298740727 ]
+			},
+			"properties" : {
+				"OBJECTID" : 355,
+				"NAME" : "H&M - United Square",
+				"ACCEPTEDITEMS" : "Clothing",
+				"DESCRIPTION" : "H&M runs a Garment Collecting Programme which accepts any unwanted clothes or textiles, by any brand and in any condition. Clothes that can be reworn will be marketed as second-hand goods, while those that can't will be shredded and recycled to produce new clothes, insulation material, or cleaning cloths.",
+				"REUSETYPE" : "Donate",
+				"FULLADDRESS" : "101 Thomson Road\nUnited Square #01-04",
+				"BLOCK" : "101",
+				"STREETNAME" : "Thomson Road",
+				"BUILDINGNAME" : "United Square #01-04",
+				"POSTCODE" : "307591",
+				"INC_CRC" : "1C1585B08EB6677B",
+				"FMEL_UPD_D" : "20220822165846"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.82158925490758, 1.263895802318296 ]
+			},
+			"properties" : {
+				"OBJECTID" : 356,
+				"NAME" : "H&M - Vivo City",
+				"ACCEPTEDITEMS" : "Clothing",
+				"DESCRIPTION" : "H&M runs a Garment Collecting Programme which accepts any unwanted clothes or textiles, by any brand and in any condition. Clothes that can be reworn will be marketed as second-hand goods, while those that can't will be shredded and recycled to produce new clothes, insulation material, or cleaning cloths.",
+				"REUSETYPE" : "Donate",
+				"FULLADDRESS" : "1 Harbourfront Walk, Vivo City #01-18/19/20",
+				"BLOCK" : "1",
+				"STREETNAME" : "Harbourfront Walk",
+				"BUILDINGNAME" : "Vivo City #01-18/19/20",
+				"POSTCODE" : "98585",
+				"INC_CRC" : "5751731752638206",
+				"FMEL_UPD_D" : "20220822165846"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.95717421877711, 1.3468090912385788 ]
+			},
+			"properties" : {
+				"OBJECTID" : 357,
+				"NAME" : "Metta Welfare Association",
+				"ACCEPTEDITEMS" : "Clothing , ICT equipment",
+				"DESCRIPTION" : "Metta provides social services for the community. Once donated items are accepted, Metta will decide on which to use, distribute to their beneficiaries or centres, transfer to other Social Service Agencies or other external parties.",
+				"REUSETYPE" : "Donate",
+				"FULLADDRESS" : "32 Simei Street 1, Metta Building Lift Lobby B1",
+				"BLOCK" : "32",
+				"STREETNAME" : "Simei Street 1",
+				"BUILDINGNAME" : "Metta Building Lift Lobby B1",
+				"POSTCODE" : "529950",
+				"INC_CRC" : "1FB2BC36F08DAA8F",
+				"FMEL_UPD_D" : "20220822165846"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.81297618815267, 1.29539368179319 ]
+			},
+			"properties" : {
+				"OBJECTID" : 358,
+				"NAME" : "MINDS - Margaret",
+				"ACCEPTEDITEMS" : "Baby and children's Items , Bags and accessories , Books, Clothing , Furniture , Household goods , Other electrical appliances , Shoes , Stationery",
+				"DESCRIPTION" : "Donations will provide for the daily operations of MINDS centres, schools and residential home, or may be retailed at the MINDS Shop.",
+				"REUSETYPE" : "Donate",
+				"FULLADDRESS" : "800 Margaret Drive",
+				"BLOCK" : "800",
+				"STREETNAME" : "Margaret Drive",
+				"BUILDINGNAME" : null,
+				"POSTCODE" : "149310",
+				"INC_CRC" : "377D887D27F75338",
+				"FMEL_UPD_D" : "20220822165846"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.79786762489593, 1.4371901200062847 ]
+			},
+			"properties" : {
+				"OBJECTID" : 359,
+				"NAME" : "MINDS - Woodlands",
+				"ACCEPTEDITEMS" : "Baby and children's Items , Bags and accessories , Books, Clothing , Furniture , Household goods , Other electrical appliances , Shoes , Stationery",
+				"DESCRIPTION" : "Donations will provide for the daily operations of MINDS centres, schools and residential home, or may be retailed at the MINDS Shop.",
+				"REUSETYPE" : "Donate",
+				"FULLADDRESS" : "30 Woodlands Ring Road",
+				"BLOCK" : "30",
+				"STREETNAME" : "Woodlands Ring Road",
+				"BUILDINGNAME" : null,
+				"POSTCODE" : "737883",
+				"INC_CRC" : "60F443874A3ECBD4",
+				"FMEL_UPD_D" : "20220822165846"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.8774996820014, 1.371771355868635 ]
+			},
+			"properties" : {
+				"OBJECTID" : 360,
+				"NAME" : "Salvation Army - Gracehaven",
+				"ACCEPTEDITEMS" : "Baby and children's Items , Books, Clothing , Furniture , Household goods , ICT equipment , Large home appliances , Other electrical appliances , Shoes , Stationery , Toys",
+				"DESCRIPTION" : "The Salvation Army's social enterprise arm (Red Shield Industries) processes the donated items and retails those that are in good condition at their Family Stores located across Singapore.",
+				"REUSETYPE" : "Donate",
+				"FULLADDRESS" : "3 Lorong Napiri",
+				"BLOCK" : "3",
+				"STREETNAME" : "Lorong Napiri",
+				"BUILDINGNAME" : null,
+				"POSTCODE" : "547528",
+				"INC_CRC" : "35BD2B9BA4948952",
+				"FMEL_UPD_D" : "20220822165846"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.96514128023446, 1.353328364055138 ]
+			},
+			"properties" : {
+				"OBJECTID" : 361,
+				"NAME" : "Salvation Army - Hope Centre",
+				"ACCEPTEDITEMS" : "Baby and children's Items , Books, Clothing , Furniture , Household goods , ICT equipment , Large home appliances , Other electrical appliances , Shoes , Stationery , Toys",
+				"DESCRIPTION" : "The Salvation Army's social enterprise arm (Red Shield Industries) processes the donated items and retails those that are in good condition at their Family Stores located across Singapore.",
+				"REUSETYPE" : "Donate",
+				"FULLADDRESS" : "7 Upper Changi Road North",
+				"BLOCK" : "7",
+				"STREETNAME" : "Upper Changi Road North",
+				"BUILDINGNAME" : null,
+				"POSTCODE" : "507705",
+				"INC_CRC" : "4FB8AE51CD50ACD0",
+				"FMEL_UPD_D" : "20220822165846"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.74673449680041, 1.334898437174758 ]
+			},
+			"properties" : {
+				"OBJECTID" : 362,
+				"NAME" : "Salvation Army - IMM",
+				"ACCEPTEDITEMS" : "Baby and children's Items , Books, Clothing , Furniture , Household goods , ICT equipment , Large home appliances , Other electrical appliances , Shoes , Stationery , Toys",
+				"DESCRIPTION" : "The Salvation Army's social enterprise arm (Red Shield Industries) processes the donated items and retails those that are in good condition at their Family Stores located across Singapore.",
+				"REUSETYPE" : "Donate",
+				"FULLADDRESS" : "2 Jurong East Street 21",
+				"BLOCK" : "2",
+				"STREETNAME" : "Jurong East Street 21",
+				"BUILDINGNAME" : null,
+				"POSTCODE" : "609601",
+				"INC_CRC" : "9FB1C7B3E8E945FE",
+				"FMEL_UPD_D" : "20220822165846"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.7682094168003, 1.362372136847525 ]
+			},
+			"properties" : {
+				"OBJECTID" : 363,
+				"NAME" : "Salvation Army - Praisehaven",
+				"ACCEPTEDITEMS" : "Baby and children's Items , Books, Clothing , Furniture , Household goods , ICT equipment , Large home appliances , Other electrical appliances , Shoes , Stationery , Toys",
+				"DESCRIPTION" : "The Salvation Army's social enterprise arm (Red Shield Industries) processes the donated items and retails those that are in good condition at their Family Stores located across Singapore.",
+				"REUSETYPE" : "Donate",
+				"FULLADDRESS" : "500 Upper Bukit Timah Road",
+				"BLOCK" : "500",
+				"STREETNAME" : "Upper Bukit Timah Road",
+				"BUILDINGNAME" : null,
+				"POSTCODE" : "678106",
+				"INC_CRC" : "520E40C4D925DEA1",
+				"FMEL_UPD_D" : "20220822165846"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.81507334339288, 1.29476319554134 ]
+			},
+			"properties" : {
+				"OBJECTID" : 364,
+				"NAME" : "Salvation Army - Tanglin Family Hub",
+				"ACCEPTEDITEMS" : "Baby and children's Items , Books, Clothing , Furniture , Household goods , ICT equipment , Large home appliances , Other electrical appliances , Shoes , Stationery , Toys",
+				"DESCRIPTION" : "The Salvation Army's social enterprise arm (Red Shield Industries) processes the donated items and retails those that are in good condition at their Family Stores located across Singapore.",
+				"REUSETYPE" : "Donate",
+				"FULLADDRESS" : "356 Tanglin Road",
+				"BLOCK" : "356",
+				"STREETNAME" : "Tanglin Road",
+				"BUILDINGNAME" : null,
+				"POSTCODE" : "247674",
+				"INC_CRC" : "3B66144FBF5D4B58",
+				"FMEL_UPD_D" : "20220822165846"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.77588385658348, 1.2904290290548235 ]
+			},
+			"properties" : {
+				"OBJECTID" : 365,
+				"NAME" : "Salvation Army - The Haven",
+				"ACCEPTEDITEMS" : "Baby and children's Items , Books, Clothing , Furniture , Household goods , ICT equipment , Large home appliances , Other electrical appliances , Shoes , Stationery , Toys",
+				"DESCRIPTION" : "The Salvation Army's social enterprise arm (Red Shield Industries) processes the donated items and retails those that are in good condition at their Family Stores located across Singapore.",
+				"REUSETYPE" : "Donate",
+				"FULLADDRESS" : "350 Pasir Panjang Road",
+				"BLOCK" : "350",
+				"STREETNAME" : "Pasir Panjang Road",
+				"BUILDINGNAME" : null,
+				"POSTCODE" : "118692",
+				"INC_CRC" : "6CC72A13F19C87EF",
+				"FMEL_UPD_D" : "20220822165846"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.84208577186877, 1.4373210969386414 ]
+			},
+			"properties" : {
+				"OBJECTID" : 366,
+				"NAME" : "SiloamXperience Outreach Ltd",
+				"ACCEPTEDITEMS" : "Bags and accessories , Books, Clothing , ICT equipment , Other electrical appliances , Shoes , Stationery , Toys",
+				"DESCRIPTION" : "SiloamXperience is committed to creating sustainable change in the lives of underprivileged communities through quality education and practical help. They accept donations for their thrift store under Project Trash to Treasure (t2t). Needy clients from family service centres and ex-offenders can shop for free under their Pay-It-4ward programme. Other customers can purchase items at good bargains, and the net sales proceeds go towards supporting their causes and initiatives.",
+				"REUSETYPE" : "Donate",
+				"FULLADDRESS" : "1 Yishun Industrial Street 1, A'Posh BizHub #05-15/16",
+				"BLOCK" : "1",
+				"STREETNAME" : "Yishun Industrial Street 1",
+				"BUILDINGNAME" : "A'Posh BizHub #05-15/16",
+				"POSTCODE" : "768160",
+				"INC_CRC" : "23D464DAFA4B40B5",
+				"FMEL_UPD_D" : "20220822165846"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.84641939019332, 1.4230808217720252 ]
+			},
+			"properties" : {
+				"OBJECTID" : 367,
+				"NAME" : "Singapore Anglican Community Services (Something Old Something New) - Angilican Senior Centre (Yishun)",
+				"ACCEPTEDITEMS" : "Books, Clothing , Household goods , Stationery , Toys",
+				"DESCRIPTION" : "SACS runs a Something Old Something New (SOSN) social enterprise thrift shop selling preloved items and a platform to train and equip persons recovering from mental health issues with retail and logistic skills to boost their employability. Only SOSN (Simei) is currently accepting donations (till further notice), in view of the COVID-19 situation.",
+				"REUSETYPE" : "Donate",
+				"FULLADDRESS" : "426A Yishun Avenue 11, #01-74",
+				"BLOCK" : "426A",
+				"STREETNAME" : "Yishun Avenue 11",
+				"BUILDINGNAME" : "#01-74",
+				"POSTCODE" : "761426",
+				"INC_CRC" : "8CB2382BA2DC209A",
+				"FMEL_UPD_D" : "20220822165846"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.85706550552648, 1.315366754339074 ]
+			},
+			"properties" : {
+				"OBJECTID" : 368,
+				"NAME" : "Singapore Anglican Community Services (Something Old Something New) - Anglican Care Centre (Farrer Park)",
+				"ACCEPTEDITEMS" : "Books, Clothing , Household goods , Stationery , Toys",
+				"DESCRIPTION" : "SACS runs a Something Old Something New (SOSN) social enterprise thrift shop selling preloved items and a platform to train and equip persons recovering from mental health issues with retail and logistic skills to boost their employability. Only SOSN (Simei) is currently accepting donations (till further notice), in view of the COVID-19 situation.",
+				"REUSETYPE" : "Donate",
+				"FULLADDRESS" : "375 Race Course Road",
+				"BLOCK" : "375",
+				"STREETNAME" : "Race Course Road",
+				"BUILDINGNAME" : null,
+				"POSTCODE" : "218644",
+				"INC_CRC" : "C47A71F9C03E3C18",
+				"FMEL_UPD_D" : "20220822165846"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.95086030154589, 1.3703976440548005 ]
+			},
+			"properties" : {
+				"OBJECTID" : 369,
+				"NAME" : "Singapore Anglican Community Services (Something Old Something New) - Anglican Care Centre (Pasir Ris)",
+				"ACCEPTEDITEMS" : "Books, Clothing , Household goods , Stationery , Toys",
+				"DESCRIPTION" : "SACS runs a Something Old Something New (SOSN) social enterprise thrift shop selling preloved items and a platform to train and equip persons recovering from mental health issues with retail and logistic skills to boost their employability. Only SOSN (Simei) is currently accepting donations (till further notice), in view of the COVID-19 situation.",
+				"REUSETYPE" : "Donate",
+				"FULLADDRESS" : "534 Pasir Ris Drive 1, #01-266",
+				"BLOCK" : "534",
+				"STREETNAME" : "Pasir Ris Drive 1",
+				"BUILDINGNAME" : "#01-266",
+				"POSTCODE" : "510534",
+				"INC_CRC" : "29732D0D9EC41217",
+				"FMEL_UPD_D" : "20220822165846"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.78955465505673, 1.430866868618122 ]
+			},
+			"properties" : {
+				"OBJECTID" : 370,
+				"NAME" : "Singapore Anglican Community Services (Something Old Something New) - Anglican Senior Centre (Woodlands)",
+				"ACCEPTEDITEMS" : "Books, Clothing , Household goods , Stationery , Toys",
+				"DESCRIPTION" : "SACS runs a Something Old Something New (SOSN) social enterprise thrift shop selling preloved items and a platform to train and equip persons recovering from mental health issues with retail and logistic skills to boost their employability. Only SOSN (Simei) is currently accepting donations (till further notice), in view of the COVID-19 situation.",
+				"REUSETYPE" : "Donate",
+				"FULLADDRESS" : "572A Woodlands Avenue 1, #01-800",
+				"BLOCK" : "572A",
+				"STREETNAME" : "Woodlands Avenue 1",
+				"BUILDINGNAME" : "#01-800",
+				"POSTCODE" : "731572",
+				"INC_CRC" : "E6CD5BC60586D6F7",
+				"FMEL_UPD_D" : "20220822165846"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.85159836749128, 1.2994969871202595 ]
+			},
+			"properties" : {
+				"OBJECTID" : 371,
+				"NAME" : "Singapore Council of Women Organisation (Star Shelter)",
+				"ACCEPTEDITEMS" : "Food",
+				"DESCRIPTION" : "SCWO Star Shelter aims to provide a safe temporary refuse for women and their children who are victims of family violence. The shelter regularly requires donation of everyday items such as food and household items.",
+				"REUSETYPE" : "Donate",
+				"FULLADDRESS" : "96 Waterloo Street",
+				"BLOCK" : "96",
+				"STREETNAME" : "Waterloo Street",
+				"BUILDINGNAME" : null,
+				"POSTCODE" : "187967",
+				"INC_CRC" : "54EC8A1E7DBAF841",
+				"FMEL_UPD_D" : "20220822165846"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.81144093126107, 1.2878771512415392 ]
+			},
+			"properties" : {
+				"OBJECTID" : 372,
+				"NAME" : "South Central Community - Branch Family Service Centre",
+				"ACCEPTEDITEMS" : "Baby and children's Items , Baby and children's Items , Clothing , Food , Toys",
+				"DESCRIPTION" : "Pre-loved items are channeled to low-income and vulnerable families in the community.",
+				"REUSETYPE" : "Donate",
+				"FULLADDRESS" : "50 Hoy Fatt Road, #01-131",
+				"BLOCK" : "50",
+				"STREETNAME" : "Hoy Fatt Road",
+				"BUILDINGNAME" : "#01-131",
+				"POSTCODE" : "150050",
+				"INC_CRC" : "DA030DC6F01E5A93",
+				"FMEL_UPD_D" : "20220822165846"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.82760071269665, 1.2922314433043107 ]
+			},
+			"properties" : {
+				"OBJECTID" : 373,
+				"NAME" : "South Central Community - Main Family Service Centre",
+				"ACCEPTEDITEMS" : "Baby and children's Items , Clothing , Food , Toys",
+				"DESCRIPTION" : "Pre-loved items are channeled to low-income and vulnerable families in the community.",
+				"REUSETYPE" : "Donate",
+				"FULLADDRESS" : "5 Delta Avenue, #01-09",
+				"BLOCK" : "5",
+				"STREETNAME" : "Delta Avenue",
+				"BUILDINGNAME" : "#01-09",
+				"POSTCODE" : "160005",
+				"INC_CRC" : "63342913DDAB496C",
+				"FMEL_UPD_D" : "20220822165846"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.89625354546769, 1.3233224137529915 ]
+			},
+			"properties" : {
+				"OBJECTID" : 374,
+				"NAME" : "SSVP Singapore",
+				"ACCEPTEDITEMS" : "Bags and accessories , Clothing , Household goods , Other electrical appliances , Toys",
+				"DESCRIPTION" : "SSVP receives pre-loved items to be sold at its SSVP Shop at affordable prices. The proceeds from the shop go towards helping the poor.",
+				"REUSETYPE" : "Donate",
+				"FULLADDRESS" : "122 Eunos Avenue 7, Richfield Industrial Centre #06-20",
+				"BLOCK" : "122",
+				"STREETNAME" : "Eunos Avenue 7",
+				"BUILDINGNAME" : "Richfield Industrial Centre #06-20",
+				"POSTCODE" : "409575",
+				"INC_CRC" : "4F38C0F3A7EC884D",
+				"FMEL_UPD_D" : "20220822165846"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.8192580837882, 1.2845485561728842 ]
+			},
+			"properties" : {
+				"OBJECTID" : 375,
+				"NAME" : "Thryft - Sprout Hub",
+				"ACCEPTEDITEMS" : "Books, Stationery",
+				"DESCRIPTION" : "Thryft is an online secondhand bookstore. Users can donate their books to the Books for Charity collection, or trade-in the books for Thryft credits. Donated books are resold as Books for Charity and 50% of the profits go to their charity partners.",
+				"REUSETYPE" : "Donate, Resell",
+				"FULLADDRESS" : "102 Henderson Road",
+				"BLOCK" : "102",
+				"STREETNAME" : "Henderson Road",
+				"BUILDINGNAME" : null,
+				"POSTCODE" : "159562",
+				"INC_CRC" : "C6FBDA3C68D24D8C",
+				"FMEL_UPD_D" : "20220822165846"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.68835575593452, 1.3283038177322022 ]
+			},
+			"properties" : {
+				"OBJECTID" : 376,
+				"NAME" : "Thryft - WarehouseJoy",
+				"ACCEPTEDITEMS" : "Books, Stationery",
+				"DESCRIPTION" : "Thryft is an online secondhand bookstore. Users can donate their books to the Books for Charity collection, or trade-in the books for Thryft credits. Donated books are resold as Books for Charity and 50% of the profits go to their charity partners.",
+				"REUSETYPE" : "Donate, Resell",
+				"FULLADDRESS" : "23 Kian Teck Road #02-00",
+				"BLOCK" : "23",
+				"STREETNAME" : "Kian Teck Road",
+				"BUILDINGNAME" : "#02-00",
+				"POSTCODE" : "628774",
+				"INC_CRC" : "C7E7DC34B7994DAE",
+				"FMEL_UPD_D" : "20220822165846"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.90195304561097, 1.3306880230243143 ]
+			},
+			"properties" : {
+				"OBJECTID" : 377,
+				"NAME" : "TOUCH Community Services",
+				"ACCEPTEDITEMS" : "Bags and accessories , Clothing , Household goods , Other electrical appliances",
+				"DESCRIPTION" : "TOUCH Community Services reaches out to individuals from all backgrounds, including children, youth, families, persons with special needs and the elderly. TOUCH Ubi Hostel offers a stay-in residential programme for adults with mild intellectual disabilities. They accept donations for the 301 Thrift Mart, which is a training platform for their adult clients. However, the Thrift Mart operations are currently suspended due to the current COVID-19 situation.",
+				"REUSETYPE" : "Donate",
+				"FULLADDRESS" : "201 Ubi Avenue 1, #01-295",
+				"BLOCK" : "201",
+				"STREETNAME" : "Ubi Avenue 1",
+				"BUILDINGNAME" : "#01-295",
+				"POSTCODE" : "400301",
+				"INC_CRC" : "8709B3E9F83A513A",
+				"FMEL_UPD_D" : "20220822165846"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.79289757740234, 1.307434110367384 ]
+			},
+			"properties" : {
+				"OBJECTID" : 378,
+				"NAME" : "Visio Optical",
+				"ACCEPTEDITEMS" : "Bags and accessories",
+				"DESCRIPTION" : "Visio is an optical shop which runs a spectacle collection programme to ensure that spectacles are made available to the needy. This includes elderly people in nursing homes and day-care centres, needy families, and any individuals who are referred to Visio by a registered charitable organisation.",
+				"REUSETYPE" : "Donate",
+				"FULLADDRESS" : "43 Holland Drive, #01-67",
+				"BLOCK" : "43",
+				"STREETNAME" : "Holland Drive",
+				"BUILDINGNAME" : "#01-67",
+				"POSTCODE" : "270043",
+				"INC_CRC" : "CE72456F552CDF84",
+				"FMEL_UPD_D" : "20220822165846"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.82850901719983, 1.3061957946135034 ]
+			},
+			"properties" : {
+				"OBJECTID" : 379,
+				"NAME" : "Woods in the Books - Books Ahoy! Somerset",
+				"ACCEPTEDITEMS" : "Bags and accessories",
+				"DESCRIPTION" : "Woods in the Books is a children's bookstore that collects clean and dry paper bags for customers to reuse when needed.",
+				"REUSETYPE" : "Donate",
+				"FULLADDRESS" : "583 Orchard Road, Forum #02-03",
+				"BLOCK" : "583",
+				"STREETNAME" : "Orchard Road",
+				"BUILDINGNAME" : "Forum #02-03",
+				"POSTCODE" : "238884",
+				"INC_CRC" : "F45AA56DDC644870",
+				"FMEL_UPD_D" : "20220822165846"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.83037268023796, 1.2823878088225522 ]
+			},
+			"properties" : {
+				"OBJECTID" : 380,
+				"NAME" : "Woods in the Books - Yong Siak",
+				"ACCEPTEDITEMS" : "Bags and accessories",
+				"DESCRIPTION" : "Woods in the Books is a children's bookstore that collects clean and dry paper bags for customers to reuse when needed.",
+				"REUSETYPE" : "Donate",
+				"FULLADDRESS" : "3 Yong Siak Street",
+				"BLOCK" : "3",
+				"STREETNAME" : "Yong Siak Street",
+				"BUILDINGNAME" : null,
+				"POSTCODE" : "168642",
+				"INC_CRC" : "374E993A620F5DCA",
+				"FMEL_UPD_D" : "20220822165846"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.94445809392462, 1.354801078466758 ]
+			},
+			"properties" : {
+				"OBJECTID" : 381,
+				"NAME" : "Cash Converters - Tampines",
+				"ACCEPTEDITEMS" : "Baby and children's Items , Bags and accessories , Books, Clothing , Furniture , Household goods , ICT equipment , Other electrical appliances , Shoes , Stationery , Toys",
+				"DESCRIPTION" : "Cash Converters is a place to buy and sell. Individuals can go to a counter to sell their goods, or browse and shop through their large selection of used and new goods.",
+				"REUSETYPE" : "Resell",
+				"FULLADDRESS" : "510 Tampines Avenue 1, #01-250",
+				"BLOCK" : "510",
+				"STREETNAME" : "Tampines Avenue 1",
+				"BUILDINGNAME" : "#01-250",
+				"POSTCODE" : "520510",
+				"INC_CRC" : "A263806EE51AF0B2",
+				"FMEL_UPD_D" : "20220822165846"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.85541118258217, 1.2991128709669995 ]
+			},
+			"properties" : {
+				"OBJECTID" : 383,
+				"NAME" : "Refash - Bugis Junction",
+				"ACCEPTEDITEMS" : "Bags and accessories , Books, Clothing , Clothing , Stationery",
+				"DESCRIPTION" : "Refash is a secondhand clothing store. Users can drop off their clothes in exchange for cash or credits.",
+				"REUSETYPE" : "Resell",
+				"FULLADDRESS" : "200 Victoria Street, Bugis Junction #03-20",
+				"BLOCK" : "200",
+				"STREETNAME" : "Victoria Street",
+				"BUILDINGNAME" : "Bugis Junction #03-20",
+				"POSTCODE" : "188021",
+				"INC_CRC" : "6A4F422DEF344977",
+				"FMEL_UPD_D" : "20220822165846"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.94372769692683, 1.3522780323167087 ]
+			},
+			"properties" : {
+				"OBJECTID" : 384,
+				"NAME" : "Refash - Century Square",
+				"ACCEPTEDITEMS" : "Bags and accessories , Books, Clothing , Clothing , Stationery",
+				"DESCRIPTION" : "Refash is a secondhand clothing store. Users can drop off their clothes in exchange for cash or credits.",
+				"REUSETYPE" : "Resell",
+				"FULLADDRESS" : "2 Tampines Central 5, Century Square #02-06",
+				"BLOCK" : "2",
+				"STREETNAME" : "Tampines Central 5",
+				"BUILDINGNAME" : "Century Square #02-05",
+				"POSTCODE" : "529509",
+				"INC_CRC" : "61935790E478D849",
+				"FMEL_UPD_D" : "20220822165846"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.96238930319518, 1.3343251560098144 ]
+			},
+			"properties" : {
+				"OBJECTID" : 385,
+				"NAME" : "Refash - Changi City Point",
+				"ACCEPTEDITEMS" : "Bags and accessories , Books, Clothing , Clothing , Stationery",
+				"DESCRIPTION" : "Refash is a secondhand clothing store. Users can drop off their clothes in exchange for cash or credits.",
+				"REUSETYPE" : "Resell",
+				"FULLADDRESS" : "5 Changi Business Park Central 1, Changi City Point #02-24",
+				"BLOCK" : "5",
+				"STREETNAME" : "Changi Business Park Central 1",
+				"BUILDINGNAME" : "Changi City Point #02-24",
+				"POSTCODE" : "486038",
+				"INC_CRC" : "F775E2BC1FB8D65C",
+				"FMEL_UPD_D" : "20220822165846"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.95302450382567, 1.3427061864390135 ]
+			},
+			"properties" : {
+				"OBJECTID" : 386,
+				"NAME" : "Refash - Eastpoint Mall",
+				"ACCEPTEDITEMS" : "Bags and accessories , Books, Clothing , Clothing , Stationery",
+				"DESCRIPTION" : "Refash is a secondhand clothing store. Users can drop off their clothes in exchange for cash or credits.",
+				"REUSETYPE" : "Resell",
+				"FULLADDRESS" : "3 Simei Street 6, Eastpoint Mall #01-K10",
+				"BLOCK" : "3",
+				"STREETNAME" : "Simei Street 6",
+				"BUILDINGNAME" : "Eastpoint Mall #01-K10",
+				"POSTCODE" : "528833",
+				"INC_CRC" : "3050F06A8DD0277E",
+				"FMEL_UPD_D" : "20220822165846"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.76274117629025, 1.3783497126086577 ]
+			},
+			"properties" : {
+				"OBJECTID" : 387,
+				"NAME" : "Refash - Hillion Mall",
+				"ACCEPTEDITEMS" : "Bags and accessories , Books, Clothing , Clothing , Stationery",
+				"DESCRIPTION" : "Refash is a secondhand clothing store. Users can drop off their clothes in exchange for cash or credits.",
+				"REUSETYPE" : "Resell",
+				"FULLADDRESS" : "17 Petir Road, Hillion Mall #B1-34/35",
+				"BLOCK" : "17",
+				"STREETNAME" : "Petir Road",
+				"BUILDINGNAME" : "Hillion Mall #B1-34/35",
+				"POSTCODE" : "678278",
+				"INC_CRC" : "B978567B1221CC3D",
+				"FMEL_UPD_D" : "20220822165846"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.83577649668752, 1.4296984796948624 ]
+			},
+			"properties" : {
+				"OBJECTID" : 388,
+				"NAME" : "Refash - Northpoint City",
+				"ACCEPTEDITEMS" : "Bags and accessories , Books, Clothing , Clothing , Stationery",
+				"DESCRIPTION" : "Refash is a secondhand clothing store. Users can drop off their clothes in exchange for cash or credits.",
+				"REUSETYPE" : "Resell",
+				"FULLADDRESS" : "930 Yishun Avenue 2, Northpoint City #02-156/157",
+				"BLOCK" : "930",
+				"STREETNAME" : "Yishun Avenue 2",
+				"BUILDINGNAME" : "Northpoint City #02-156/157",
+				"POSTCODE" : "769098",
+				"INC_CRC" : "C1B4B59079100D21",
+				"FMEL_UPD_D" : "20220822165846"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.83922407700497, 1.3005095418351722 ]
+			},
+			"properties" : {
+				"OBJECTID" : 389,
+				"NAME" : "Refash - Orchard Gateway",
+				"ACCEPTEDITEMS" : "Bags and accessories , Books, Clothing , Clothing , Stationery",
+				"DESCRIPTION" : "Refash is a secondhand clothing store. Users can drop off their clothes in exchange for cash or credits.",
+				"REUSETYPE" : "Resell",
+				"FULLADDRESS" : "277 Orchard Road, Orchard Gateway #02-09",
+				"BLOCK" : "277",
+				"STREETNAME" : "Orchard Road",
+				"BUILDINGNAME" : "Orchard Gateway #02-09",
+				"POSTCODE" : "238858",
+				"INC_CRC" : "BE1CAD1F620AE77E",
+				"FMEL_UPD_D" : "20220822165846"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.84655599887638, 1.2888629165868584 ]
+			},
+			"properties" : {
+				"OBJECTID" : 390,
+				"NAME" : "Refash - The Central",
+				"ACCEPTEDITEMS" : "Bags and accessories , Books, Clothing , Clothing , Stationery",
+				"DESCRIPTION" : "Refash is a secondhand clothing store. Users can drop off their clothes in exchange for cash or credits.",
+				"REUSETYPE" : "Resell",
+				"FULLADDRESS" : "6 Eu Tong Sen Street, The Central, #01-50",
+				"BLOCK" : "6",
+				"STREETNAME" : "Eu Tong Sen Street",
+				"BUILDINGNAME" : "The Central, #01-50",
+				"POSTCODE" : "59817",
+				"INC_CRC" : "7E766727039B832B",
+				"FMEL_UPD_D" : "20220822165846"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.87606765768867, 1.3913930581561316 ]
+			},
+			"properties" : {
+				"OBJECTID" : 391,
+				"NAME" : "Refash - The Seletar Mall",
+				"ACCEPTEDITEMS" : "Bags and accessories , Books, Clothing , Clothing , Stationery",
+				"DESCRIPTION" : "Refash is a secondhand clothing store. Users can drop off their clothes in exchange for cash or credits.",
+				"REUSETYPE" : "Resell",
+				"FULLADDRESS" : "33 Sengkang West Avenue, The Seletar Mall #01-22",
+				"BLOCK" : "33",
+				"STREETNAME" : "Sengkang West Avenue",
+				"BUILDINGNAME" : "The Seletar Mall #01-22",
+				"POSTCODE" : "797653",
+				"INC_CRC" : "3BD72E3B18C73AFF",
+				"FMEL_UPD_D" : "20220822165846"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.82693508428727, 1.286463453186875 ]
+			},
+			"properties" : {
+				"OBJECTID" : 392,
+				"NAME" : "Refash - Tiong Bahru Plaza",
+				"ACCEPTEDITEMS" : "Bags and accessories , Books, Clothing , Clothing , Stationery",
+				"DESCRIPTION" : "Refash is a secondhand clothing store. Users can drop off their clothes in exchange for cash or credits.",
+				"REUSETYPE" : "Resell",
+				"FULLADDRESS" : "298 Tiong Bahru Road, Tiong Bahru Plaza #02-128",
+				"BLOCK" : "298",
+				"STREETNAME" : "Tiong Bahru Road",
+				"BUILDINGNAME" : "Tiong Bahru Plaza #02-128",
+				"POSTCODE" : "168732",
+				"INC_CRC" : "529D5820E412CF2E",
+				"FMEL_UPD_D" : "20220822165846"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.74258601774642, 1.334025287454537 ]
+			},
+			"properties" : {
+				"OBJECTID" : 393,
+				"NAME" : "Refash - Westgate",
+				"ACCEPTEDITEMS" : "Bags and accessories , Books, Clothing , Clothing , Stationery",
+				"DESCRIPTION" : "Refash is a secondhand clothing store. Users can drop off their clothes in exchange for cash or credits.",
+				"REUSETYPE" : "Resell",
+				"FULLADDRESS" : "3 Gateway Drive, Westgate #02-31",
+				"BLOCK" : "3",
+				"STREETNAME" : "Gateway Drive",
+				"BUILDINGNAME" : "Westgate #02-31",
+				"POSTCODE" : "608532",
+				"INC_CRC" : "F7A1D2FAEA3EFC73",
+				"FMEL_UPD_D" : "20220822165846"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.84123645977593, 1.4179992555656586 ]
+			},
+			"properties" : {
+				"OBJECTID" : 394,
+				"NAME" : "Refash - Wisteria Mall",
+				"ACCEPTEDITEMS" : "Bags and accessories , Books, Clothing , Clothing , Stationery",
+				"DESCRIPTION" : "Refash is a secondhand clothing store. Users can drop off their clothes in exchange for cash or credits.",
+				"REUSETYPE" : "Resell",
+				"FULLADDRESS" : "598 Yishun Ring Road, Wisteria Mall #01-05",
+				"BLOCK" : "598",
+				"STREETNAME" : "Yishun Ring Road",
+				"BUILDINGNAME" : "Wisteria Mall #01-05",
+				"POSTCODE" : "768698",
+				"INC_CRC" : "6B840B18E8A56345",
+				"FMEL_UPD_D" : "20220822165846"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.8394347435126, 1.300838907371637 ]
+			},
+			"properties" : {
+				"OBJECTID" : 395,
+				"NAME" : "Swapaholic",
+				"ACCEPTEDITEMS" : "Clothing",
+				"DESCRIPTION" : "Swapaholic is a clothing and accessory swap that helps declutter and refresh your closet - without hurting your wallet and our planet.",
+				"REUSETYPE" : "Swapping",
+				"FULLADDRESS" : "181 Orchard Road, Orchard Central #04-07",
+				"BLOCK" : "181",
+				"STREETNAME" : "Orchard Road",
+				"BUILDINGNAME" : "Orchard Central #04-07",
+				"POSTCODE" : "238896",
+				"INC_CRC" : "DC4E5F1917BA468B",
+				"FMEL_UPD_D" : "20220822165846"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.85048723915229, 1.3316681403984283 ]
+			},
+			"properties" : {
+				"OBJECTID" : 382,
+				"NAME" : "Cash Converters - Toa Payoh",
+				"ACCEPTEDITEMS" : "Baby and children's Items , Bags and accessories , Books, Clothing , Furniture , Household goods , ICT equipment , Other electrical appliances , Shoes , Stationery , Toys",
+				"DESCRIPTION" : "Cash Converters is a place to buy and sell. Individuals can go to a counter to sell their goods, or browse and shop through their large selection of used and new goods.",
+				"REUSETYPE" : "Resell",
+				"FULLADDRESS" : "192 Toa Payoh Lorong 4, #01-674",
+				"BLOCK" : "192",
+				"STREETNAME" : "Toa Payoh Lorong 4",
+				"BUILDINGNAME" : "#01-674",
+				"POSTCODE" : "310192",
+				"INC_CRC" : "C513737509DA162D",
+				"FMEL_UPD_D" : "20220822165846"
+			}
+		}
+	]
+}

@@ -1,0 +1,9 @@
+{
+  "build": {
+    "env": {
+      "PRISMA_GENERATE_SKIP_AUTOINSTALL": "false"
+    }
+  },
+  "installCommand": "pnpm install",
+  "buildCommand": "pnpm build"
+}

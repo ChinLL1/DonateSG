@@ -1,0 +1,173 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+// Looking for ways to speed up your queries, or scale easily with your serverless or edge functions?
+// Try Prisma Accelerate: https://pris.ly/cli/accelerate-init
+
+generator client {
+  provider = "prisma-client-js"
+  output   = "../app/generated/prisma"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+enum UserRole {
+  DONOR
+  REQUESTER
+}
+
+enum ItemCategory {
+  CLOTHING
+  FOOD
+  ELECTRONICS
+  FURNITURE
+  BOOKS
+  TOYS
+  HOUSEHOLD
+  OTHER
+}
+
+enum RequestPriority {
+  LOW
+  MEDIUM
+  HIGH
+  URGENT
+}
+
+enum Status {
+  OPEN
+  MATCHED
+  FULFILLED
+  CANCELLED
+}
+
+enum MatchStatus {
+  PENDING
+  ACCEPTED
+  COMPLETED
+  REJECTED
+}
+
+model Session {
+  id           String   @id @default(cuid())
+  sessionToken String   @unique
+  userId       String
+  expires      DateTime
+  user         User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+}
+
+model User {
+  id             String         @id @default(cuid())
+  name           String?
+  email          String?        @unique
+  emailVerified  DateTime?
+  image          String?
+  hashedPassword String?
+  phone          String?        @unique
+  role           UserRole?
+  sessions       Session[]
+  donations      Donation[]
+  requests       Request[]
+  notifications  Notification[]
+  offers         Offer[]
+  createdAt      DateTime       @default(now())
+  updatedAt      DateTime       @updatedAt
+}
+
+model Donation {
+  id             String       @id @default(cuid())
+  itemPicture    String? // URL to the uploaded image
+  name           String
+  category       ItemCategory
+  description    String       @db.Text
+  pickupLocation String
+  quantity       Int          @default(1)
+  status         Status       @default(OPEN)
+  matchStatus    MatchStatus?
+  donorId        String
+  donor          User         @relation(fields: [donorId], references: [id], onDelete: Cascade)
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@index([donorId])
+  @@index([status])
+  @@index([category])
+}
+
+model Request {
+  id             String          @id @default(cuid())
+  itemPicture    String? // URL to the uploaded image (optional)
+  name           String
+  category       ItemCategory
+  description    String          @db.Text
+  pickupLocation String
+  quantity       Int             @default(1)
+  priority       RequestPriority @default(MEDIUM)
+  status         Status          @default(OPEN)
+  matchStatus    MatchStatus?
+  requesterId    String
+  requester      User            @relation(fields: [requesterId], references: [id], onDelete: Cascade)
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@index([requesterId])
+  @@index([status])
+  @@index([priority])
+  @@index([category])
+}
+
+model VerificationToken {
+  identifier String
+  token      String   @unique
+  expires    DateTime
+
+  @@unique([identifier, token])
+}
+
+model Notification {
+  id         String    @id @default(cuid())
+  userId     String
+  user       User      @relation(fields: [userId], references: [id], onDelete: Cascade)
+  title      String
+  message    String    @db.Text
+  donationId String?
+  requestId  String?
+  readAt     DateTime?
+  createdAt  DateTime  @default(now())
+
+  @@index([userId, readAt])
+}
+
+model Match {
+  id              String      @id @default(cuid())
+  donationId      String // Optional - null if it's an offer
+  requestId       String
+  quantityMatched Int
+  similarityScore Float       @default(0) // Similarity score between donation and request
+  status          MatchStatus @default(PENDING)
+  createdAt       DateTime    @default(now())
+  updatedAt       DateTime    @updatedAt
+
+  @@index([donationId])
+  @@index([requestId])
+}
+
+model Offer {
+  id        String      @id @default(cuid())
+  requestId String
+  donorId   String
+  donor     User        @relation(fields: [donorId], references: [id], onDelete: Cascade)
+  message   String      @db.Text
+  quantity  Int
+  status    MatchStatus @default(PENDING)
+  createdAt DateTime    @default(now())
+  updatedAt DateTime    @updatedAt
+
+  @@index([requestId])
+  @@index([donorId])
+}
